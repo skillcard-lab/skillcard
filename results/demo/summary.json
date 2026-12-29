@@ -1,0 +1,30 @@
+[
+  {
+    "pack": "note-actions",
+    "base_exact": 0,
+    "trained_exact": 2,
+    "n": 14,
+    "base_completion_loss": 1.9483760808899067,
+    "trained_completion_loss": 0.003627222948052423,
+    "base_eval_loss": 2.6786,
+    "trained_eval_loss": 2.7418,
+    "train_seconds": 451.66517519950867,
+    "trainer_val_before": 1.8845762014389038,
+    "trainer_val_after": 0.0012034060200676322,
+    "trained_all_fields": 14,
+    "base_all_fields": 0
+  },
+  {
+    "pack": "pythia-commands",
+    "base_exact": 0,
+    "trained_exact": 10,
+    "n": 14,
+    "base_completion_loss": 4.780470257103102,
+    "trained_completion_loss": 0.3633038409099511,
+    "base_eval_loss": 2.9316,
+    "trained_eval_loss": 2.4709,
+    "train_seconds": 445.47589588165283,
+    "trainer_val_before": 4.968199729919434,
+    "trainer_val_after": 1.169628620147705
+  }
+]

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skillcard</title>
+<style>
+  body { margin: 0; font: 16px/1.45 Palatino, "Palatino Linotype", serif; background: #141311; color: #f3efe6; }
+  main { max-width: 880px; margin: 0 auto; padding: 42px 22px; }
+  h1 { font-size: 40px; margin: 0 0 8px; }
+  p { color: #d9d2c5; }
+  .kicker { color: #ff4f00; letter-spacing: 0.08em; text-transform: uppercase; font: 12px/1.2 ui-sans-serif, system-ui, sans-serif; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+  a.card { display: block; text-decoration: none; color: inherit; background: #1e1c19; border: 1px solid #34302a; border-radius: 14px; padding: 16px; }
+  a.card span { color: #b9b3a8; font: 12px ui-sans-serif, system-ui, sans-serif; }
+  a.card b { display: block; font: 32px ui-sans-serif, system-ui, sans-serif; margin: 8px 0; }
+  a.card em { display: block; font-style: normal; color: #d9d2c5; }
+  a.card small { display: block; margin-top: 6px; color: #b9b3a8; font: 12px ui-sans-serif, system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Skillcard</div>
+  <h1>Held-out answers, trained locally</h1>
+  <p>Each card is one skill. The model was trained with Pythia on this computer. Held-out requests were never in the training file. Commands are scored by exact match. Notes are scored by exact line and by whether the owner, task, and day are all right.</p>
+  <div class="grid"><a class='card' href='note-actions/report.html'><span>note-actions</span><b>14/14 fields</b><em>Pull an action out of a private note</em><small>exact line 2/14</small></a><a class='card' href='pythia-commands/report.html'><span>pythia-commands</span><b>10/14</b><em>Turn a request into one Pythia command</em><small>exact match on held-out requests</small></a></div>
+</main>
+</body>
+</html>

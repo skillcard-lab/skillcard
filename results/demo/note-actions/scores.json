@@ -1,0 +1,608 @@
+{
+  "base": [
+    {
+      "id": "Please ask Ada to send the budget by Monday.",
+      "split": "paraphrase",
+      "input": "Please ask Ada to send the budget by Monday.",
+      "expected": "owner=Ada | task=send the budget | due=Monday",
+      "predicted": "I'm sorry for any confusion but as a chatbot designed to assist users in managing their finances, I don't have the capability or ability to provide detailed information about specific tasks or deadlines like \"owner",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Could you tell Ben to book the room before Tuesday?",
+      "split": "paraphrase",
+      "input": "Could you tell Ben to book the room before Tuesday?",
+      "expected": "owner=Ben | task=book the room | due=Tuesday",
+      "predicted": "Ben is currently working on a project in his spare time that requires him to travel frequently between cities for meetings or conferences, so he needs a place where he can stay overnight without being too busy with work",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Cora ought to update the slides by Wednesday.",
+      "split": "paraphrase",
+      "input": "Cora ought to update the slides by Wednesday.",
+      "expected": "owner=Cora | task=update the slides | due=Wednesday",
+      "predicted": "Cora is a 30-day employee of Hugging Face Inc., responsible for managing the company's social media presence, providing training on digital marketing strategies, and ensuring that all employees are aware",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Ask Drew to call the shop by Thursday.",
+      "split": "seen-combo",
+      "input": "Ask Drew to call the shop by Thursday.",
+      "expected": "owner=Drew | task=call the shop | due=Thursday",
+      "predicted": "\"Detective James Smith is a 35-year-old detective specializing in homicide cases.\"",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Fay should pack the samples by Friday.",
+      "split": "seen-combo",
+      "input": "Fay should pack the samples by Friday.",
+      "expected": "owner=Fay | task=pack the samples | due=Friday",
+      "predicted": "Hi Alex! Hi there! I'm here to help you with your project on sustainable agriculture practices for a school assignment about sustainable farming methods, specifically focusing on crop rotation and soil health in permaculture systems",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Have Eli draft the agenda on Monday.",
+      "split": "seen-combo",
+      "input": "Have Eli draft the agenda on Monday.",
+      "expected": "owner=Eli | task=draft the agenda | due=Monday",
+      "predicted": "Hi Eli! Hi Eli! I'm here to help you plan your trip to Japan for your 10th birthday party, which is coming up in a few days. Here's what I can",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Ada needs to book the room by Friday.",
+      "split": "new-combo",
+      "input": "Ada needs to book the room by Friday.",
+      "expected": "owner=Ada | task=book the room | due=Friday",
+      "predicted": "The owner is: Ada Blackwell",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Tell Ben to draft the agenda before Thursday.",
+      "split": "new-combo",
+      "input": "Tell Ben to draft the agenda before Thursday.",
+      "expected": "owner=Ben | task=draft the agenda | due=Thursday",
+      "predicted": "Hi Alex! Hi there! I'm here to help you plan your trip to Paris for your 20th birthday party, which is a great opportunity for you and Ben's friendship.",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Cora should file the notes by Monday.",
+      "split": "new-combo",
+      "input": "Cora should file the notes by Monday.",
+      "expected": "owner=Cora | task=file the notes | due=Monday",
+      "predicted": "Cora is a 30-day note holder for tasks that require a specific date or time to be filed in her account, as well as an additional fee of $15 per day for",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Have Drew check the list on Tuesday.",
+      "split": "new-combo",
+      "input": "Have Drew check the list on Tuesday.",
+      "expected": "owner=Drew | task=check the list | due=Tuesday",
+      "predicted": "I'm sorry for any confusion but as a helpful AI assistant designed to assist users in their daily tasks, I don't have access to personal information or databases related to the owner, task, or due",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Ask Gus to send the budget by Wednesday.",
+      "split": "new-name",
+      "input": "Ask Gus to send the budget by Wednesday.",
+      "expected": "owner=Gus | task=send the budget | due=Wednesday",
+      "predicted": "Hi Gus! I'm Alex Thompson from the City of Angels, and I'm here to help you manage your city's budget for the upcoming week. The due date is Wednesday, so let me",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": true
+      },
+      "field_accuracy": 0.3333333333333333,
+      "all_fields": false
+    },
+    {
+      "id": "Hal needs to pack the samples by Thursday.",
+      "split": "new-name",
+      "input": "Hal needs to pack the samples by Thursday.",
+      "expected": "owner=Hal | task=pack the samples | due=Thursday",
+      "predicted": "The owner is: Hal Patel",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Tell Gus to book the room before Friday.",
+      "split": "new-name",
+      "input": "Tell Gus to book the room before Friday.",
+      "expected": "owner=Gus | task=book the room | due=Friday",
+      "predicted": "Gus is a 35-year-old man named Alex who works as a hotel manager in New York City, but he's been working at the hotel for over two years now and has",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    },
+    {
+      "id": "Please have Hal update the slides on Monday.",
+      "split": "new-name",
+      "input": "Please have Hal update the slides on Monday.",
+      "expected": "owner=Hal | task=update the slides | due=Monday",
+      "predicted": "\"Harry Smith is a 30-year-old software engineer who has been working at XYZ Corporation for over two years, focusing on developing and implementing advanced AI solutions in various industries such as",
+      "exact": false,
+      "fields": {
+        "owner": false,
+        "task": false,
+        "due": false
+      },
+      "field_accuracy": 0.0,
+      "all_fields": false
+    }
+  ],
+  "trained": [
+    {
+      "id": "Please ask Ada to send the budget by Monday.",
+      "split": "paraphrase",
+      "input": "Please ask Ada to send the budget by Monday.",
+      "expected": "owner=Ada | task=send the budget | due=Monday",
+      "predicted": "owner=Ada | task=send the budget|due|Monday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Could you tell Ben to book the room before Tuesday?",
+      "split": "paraphrase",
+      "input": "Could you tell Ben to book the room before Tuesday?",
+      "expected": "owner=Ben | task=book the room | due=Tuesday",
+      "predicted": "owner=Ben | task=book the room | due=Tuesday",
+      "exact": true,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Cora ought to update the slides by Wednesday.",
+      "split": "paraphrase",
+      "input": "Cora ought to update the slides by Wednesday.",
+      "expected": "owner=Cora | task=update the slides | due=Wednesday",
+      "predicted": "owner=Cora | task=update the slides|due=-Wednesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ask Drew to call the shop by Thursday.",
+      "split": "seen-combo",
+      "input": "Ask Drew to call the shop by Thursday.",
+      "expected": "owner=Drew | task=call the shop | due=Thursday",
+      "predicted": "owner=Drew | task=call the shop | due=Thursday",
+      "exact": true,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Fay should pack the samples by Friday.",
+      "split": "seen-combo",
+      "input": "Fay should pack the samples by Friday.",
+      "expected": "owner=Fay | task=pack the samples | due=Friday",
+      "predicted": "owner=Fay | task=pack the samples|due|Friday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Have Eli draft the agenda on Monday.",
+      "split": "seen-combo",
+      "input": "Have Eli draft the agenda on Monday.",
+      "expected": "owner=Eli | task=draft the agenda | due=Monday",
+      "predicted": "owner=Eli | task=draft the agenda on Monday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ada needs to book the room by Friday.",
+      "split": "new-combo",
+      "input": "Ada needs to book the room by Friday.",
+      "expected": "owner=Ada | task=book the room | due=Friday",
+      "predicted": "owner=Ada | task=book the room | due|Friday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Tell Ben to draft the agenda before Thursday.",
+      "split": "new-combo",
+      "input": "Tell Ben to draft the agenda before Thursday.",
+      "expected": "owner=Ben | task=draft the agenda | due=Thursday",
+      "predicted": "owner=Ben | task=draft the agenda | due|Thursday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Cora should file the notes by Monday.",
+      "split": "new-combo",
+      "input": "Cora should file the notes by Monday.",
+      "expected": "owner=Cora | task=file the notes | due=Monday",
+      "predicted": "owner=Cora | task=file the notes | due =Monday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Have Drew check the list on Tuesday.",
+      "split": "new-combo",
+      "input": "Have Drew check the list on Tuesday.",
+      "expected": "owner=Drew | task=check the list | due=Tuesday",
+      "predicted": "owner=Drew | task=check the list on Tuesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ask Gus to send the budget by Wednesday.",
+      "split": "new-name",
+      "input": "Ask Gus to send the budget by Wednesday.",
+      "expected": "owner=Gus | task=send the budget | due=Wednesday",
+      "predicted": "owner=Gus | task=send the budget | due =Wednesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Hal needs to pack the samples by Thursday.",
+      "split": "new-name",
+      "input": "Hal needs to pack the samples by Thursday.",
+      "expected": "owner=Hal | task=pack the samples | due=Thursday",
+      "predicted": "owner=Hal | task=pack the samples|due=-Thursday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Tell Gus to book the room before Friday.",
+      "split": "new-name",
+      "input": "Tell Gus to book the room before Friday.",
+      "expected": "owner=Gus | task=book the room | due=Friday",
+      "predicted": "owner=Gus | task=book the room | due|Friday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Please have Hal update the slides on Monday.",
+      "split": "new-name",
+      "input": "Please have Hal update the slides on Monday.",
+      "expected": "owner=Hal | task=update the slides | due=Monday",
+      "predicted": "owner=Hal | task=update the slides | due =Monday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    }
+  ],
+  "train_sample": [
+    {
+      "id": "Have Cora send the budget on Thursday.",
+      "split": "train",
+      "input": "Have Cora send the budget on Thursday.",
+      "expected": "owner=Cora | task=send the budget | due=Thursday",
+      "predicted": "owner=Cora | task=send the budget | due =Thursday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Tell Ada to file the notes before Tuesday.",
+      "split": "train",
+      "input": "Tell Ada to file the notes before Tuesday.",
+      "expected": "owner=Ada | task=file the notes | due=Tuesday",
+      "predicted": "owner=Ada | task=file the notes | due|Tuesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Eli needs to file the notes by Friday.",
+      "split": "train",
+      "input": "Eli needs to file the notes by Friday.",
+      "expected": "owner=Eli | task=file the notes | due=Friday",
+      "predicted": "owner=Eli | task=file the notes | due|Friday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Tell Eli to send the budget before Tuesday.",
+      "split": "train",
+      "input": "Tell Eli to send the budget before Tuesday.",
+      "expected": "owner=Eli | task=send the budget | due=Tuesday",
+      "predicted": "owner=Eli | task=send the budget | due|Tuesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ben should check the list by Wednesday.",
+      "split": "train",
+      "input": "Ben should check the list by Wednesday.",
+      "expected": "owner=Ben | task=check the list | due=Wednesday",
+      "predicted": "owner=Ben | task=check the list | due=Wednesday",
+      "exact": true,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Tell Ben to check the list before Tuesday.",
+      "split": "train",
+      "input": "Tell Ben to check the list before Tuesday.",
+      "expected": "owner=Ben | task=check the list | due=Tuesday",
+      "predicted": "owner=Ben | task=check the list | due=Tuesday",
+      "exact": true,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Have Eli file the notes on Thursday.",
+      "split": "train",
+      "input": "Have Eli file the notes on Thursday.",
+      "expected": "owner=Eli | task=file the notes | due=Thursday",
+      "predicted": "owner=Eli | task=file the notes on Thursday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ask Ada to draft the agenda by Monday.",
+      "split": "train",
+      "input": "Ask Ada to draft the agenda by Monday.",
+      "expected": "owner=Ada | task=draft the agenda | due=Monday",
+      "predicted": "owner=Ada | task=draft the agenda | due|Monday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ada needs to send the budget by Friday.",
+      "split": "train",
+      "input": "Ada needs to send the budget by Friday.",
+      "expected": "owner=Ada | task=send the budget | due=Friday",
+      "predicted": "owner=Ada | task=send the budget|due|Friday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Have Ben pack the samples on Thursday.",
+      "split": "train",
+      "input": "Have Ben pack the samples on Thursday.",
+      "expected": "owner=Ben | task=pack the samples | due=Thursday",
+      "predicted": "owner=Ben | task=pack the samples | due=Thursday",
+      "exact": true,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Tell Ada to draft the agenda before Tuesday.",
+      "split": "train",
+      "input": "Tell Ada to draft the agenda before Tuesday.",
+      "expected": "owner=Ada | task=draft the agenda | due=Tuesday",
+      "predicted": "owner=Ada | task=draft the agenda | due|Tuesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    },
+    {
+      "id": "Ada should update the slides by Wednesday.",
+      "split": "train",
+      "input": "Ada should update the slides by Wednesday.",
+      "expected": "owner=Ada | task=update the slides | due=Wednesday",
+      "predicted": "owner=Ada | task=update the slides|due|Wednesday",
+      "exact": false,
+      "fields": {
+        "owner": true,
+        "task": true,
+        "due": true
+      },
+      "field_accuracy": 1.0,
+      "all_fields": true
+    }
+  ]
+}

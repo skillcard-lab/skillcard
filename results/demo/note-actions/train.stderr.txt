@@ -1,0 +1,7 @@
+model models/HuggingFaceTB--SmolLM2-135M-Instruct (134.5M params) · LoRA r=8 · trainable 2.4M · 3510 train tokens, 599 held out
+step     0 · held-out loss 1.8846
+step    25 · train 0.3303 · held-out 0.0069 · lr 2.80e-4 · |g| 0.12 · 54 tok/s · 118s
+step    50 · train 0.0259 · held-out 0.0018 · lr 1.88e-4 · |g| 0.01 · 57 tok/s · 226s
+step    75 · train 0.0033 · held-out 0.0013 · lr 7.98e-5 · |g| 0.01 · 56 tok/s · 346s
+step   100 · train 0.0014 · held-out 0.0012 · lr 3.01e-5 · |g| 0.01 · 58 tok/s · 444s
+done · held-out loss 1.8846 → 0.0012 (perplexity 6.6 → 1.0) · saved to results/demo/note-actions/adapter

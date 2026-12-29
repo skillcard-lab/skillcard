@@ -1,0 +1,41 @@
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Please ask Ada to send the budget by Monday.
+owner=Ada | task=send the budget | due=Monday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Could you tell Ben to book the room before Tuesday?
+owner=Ben | task=book the room | due=Tuesday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Cora ought to update the slides by Wednesday.
+owner=Cora | task=update the slides | due=Wednesday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Ask Drew to call the shop by Thursday.
+owner=Drew | task=call the shop | due=Thursday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Fay should pack the samples by Friday.
+owner=Fay | task=pack the samples | due=Friday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Have Eli draft the agenda on Monday.
+owner=Eli | task=draft the agenda | due=Monday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Ada needs to book the room by Friday.
+owner=Ada | task=book the room | due=Friday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Tell Ben to draft the agenda before Thursday.
+owner=Ben | task=draft the agenda | due=Thursday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Cora should file the notes by Monday.
+owner=Cora | task=file the notes | due=Monday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Have Drew check the list on Tuesday.
+owner=Drew | task=check the list | due=Tuesday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Ask Gus to send the budget by Wednesday.
+owner=Gus | task=send the budget | due=Wednesday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Hal needs to pack the samples by Thursday.
+owner=Hal | task=pack the samples | due=Thursday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Tell Gus to book the room before Friday.
+owner=Gus | task=book the room | due=Friday
+
+Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: Please have Hal update the slides on Monday.
+owner=Hal | task=update the slides | due=Monday

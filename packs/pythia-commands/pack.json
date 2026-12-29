@@ -1,0 +1,24 @@
+{
+  "name": "pythia-commands",
+  "title": "Turn a request into one Pythia command",
+  "summary": "A local model learns to write a valid pythia command from a short request.",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "task": "command",
+  "instruction": "Write one pythia command and nothing else. Request: {request}",
+  "train": {
+    "lora": 8,
+    "steps": 100,
+    "seq": 128,
+    "batch": 2,
+    "lr": 0.0003,
+    "warmup": 8,
+    "eval_every": 25,
+    "val": 0.15,
+    "seed": 1
+  },
+  "generate": {
+    "max_tokens": 48,
+    "temp": 0,
+    "seed": 0
+  }
+}

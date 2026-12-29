@@ -1,0 +1,29 @@
+{
+  "name": "note-actions",
+  "title": "Pull an action out of a private note",
+  "summary": "A local model learns to turn a short note into owner, task, and due day. The notes never leave the machine.",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "task": "fields",
+  "fields": [
+    "owner",
+    "task",
+    "due"
+  ],
+  "instruction": "Extract the owner, task, and due day. Reply with owner=NAME | task=TASK | due=DAY and nothing else. Note: {note}",
+  "train": {
+    "lora": 8,
+    "steps": 100,
+    "seq": 128,
+    "batch": 2,
+    "lr": 0.0003,
+    "warmup": 8,
+    "eval_every": 25,
+    "val": 0.15,
+    "seed": 1
+  },
+  "generate": {
+    "max_tokens": 40,
+    "temp": 0,
+    "seed": 0
+  }
+}

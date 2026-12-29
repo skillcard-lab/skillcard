@@ -1,0 +1,7 @@
+model models/HuggingFaceTB--SmolLM2-135M-Instruct (134.5M params) · LoRA r=8 · trainable 2.4M · 3628 train tokens, 578 held out
+step     0 · held-out loss 4.9682
+step    25 · train 2.3099 · held-out 1.6742 · lr 2.80e-4 · |g| 1.52 · 60 tok/s · 107s
+step    50 · train 0.2874 · held-out 1.2851 · lr 1.88e-4 · |g| 0.07 · 62 tok/s · 207s
+step    75 · train 0.0283 · held-out 1.1696 · lr 7.98e-5 · |g| 0.06 · 61 tok/s · 316s
+step   100 · train 0.0058 · held-out 1.1836 · lr 3.01e-5 · |g| 0.02 · 58 tok/s · 438s
+done · held-out loss 4.9682 → 1.1696 (perplexity 143.8 → 3.2) · saved to results/demo/pythia-commands/adapter

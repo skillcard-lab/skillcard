@@ -1,0 +1,368 @@
+{
+  "base": [
+    {
+      "id": "train:please train notes.txt for 40 steps",
+      "split": "paraphrase",
+      "input": "please train notes.txt for 40 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 40",
+      "predicted": "Here is the Pythia Command to Train Notes:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "eval:could you evaluate poems.txt",
+      "split": "paraphrase",
+      "input": "could you evaluate poems.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct poems.txt",
+      "predicted": "I'm ready to help with that! Here's a simple Pythia command for evaluating poems in the \"Evaluate Poems\" folder:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "info:I want the model info",
+      "split": "paraphrase",
+      "input": "I want the model info",
+      "expected": "pythia info HuggingFaceTB/SmolLM2-135M-Instruct",
+      "predicted": "I'm ready to help you with your data analysis needs! Here's a simple Pythia command that can be used to retrieve the model information:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "bench:please benchmark the model",
+      "split": "paraphrase",
+      "input": "please benchmark the model",
+      "expected": "pythia bench HuggingFaceTB/SmolLM2-135M-Instruct",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "tokenize:please tokenize river",
+      "split": "paraphrase",
+      "input": "please tokenize river",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "generate:please generate from hello",
+      "split": "paraphrase",
+      "input": "please generate from hello",
+      "expected": "pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt hello --temp 0",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "train:train journal.txt for 40 steps",
+      "split": "new-slot",
+      "input": "train journal.txt for 40 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct journal.txt --steps 40",
+      "predicted": "Here's the Pythia command to train a journal file:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "train:train notes.txt for 30 steps",
+      "split": "new-slot",
+      "input": "train notes.txt for 30 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 30",
+      "predicted": "Here is the Pythia Command to Train Notes:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "train:train memo.txt for 70 steps",
+      "split": "new-slot",
+      "input": "train memo.txt for 70 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 70",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "eval:evaluate journal.txt",
+      "split": "new-slot",
+      "input": "evaluate journal.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct journal.txt",
+      "predicted": "I'm ready to help you with your request! Here's the Pythia Command for evaluating a journal file:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "tokenize:tokenize velvet",
+      "split": "new-slot",
+      "input": "tokenize velvet",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text velvet",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "generate:generate from forest",
+      "split": "new-slot",
+      "input": "generate from forest",
+      "expected": "pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt forest --temp 0",
+      "predicted": "I'm ready to help you with your project! Here's a simple command that generates from the forest:",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "train:fine-tune on memo.txt for 30 steps",
+      "split": "new-slot",
+      "input": "fine-tune on memo.txt for 30 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 30",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "eval:score memo.txt",
+      "split": "new-slot",
+      "input": "score memo.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct memo.txt",
+      "predicted": "```python",
+      "exact": false,
+      "valid_command": false
+    }
+  ],
+  "trained": [
+    {
+      "id": "train:please train notes.txt for 40 steps",
+      "split": "paraphrase",
+      "input": "please train notes.txt for 40 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 40",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 40",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:could you evaluate poems.txt",
+      "split": "paraphrase",
+      "input": "could you evaluate poems.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct poems.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct poems.txt",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "info:I want the model info",
+      "split": "paraphrase",
+      "input": "I want the model info",
+      "expected": "pythia info HuggingFaceTB/SmolLM2-135M-Instruct",
+      "predicted": "pythia info HuggingFaceTB/SmolLM2-135M-Instruct",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "bench:please benchmark the model",
+      "split": "paraphrase",
+      "input": "please benchmark the model",
+      "expected": "pythia bench HuggingFaceTB/SmolLM2-135M-Instruct",
+      "predicted": "pythia bench HuggingFaceTB/SmolLM2-135M-Instruct",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "tokenize:please tokenize river",
+      "split": "paraphrase",
+      "input": "please tokenize river",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river",
+      "predicted": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "generate:please generate from hello",
+      "split": "paraphrase",
+      "input": "please generate from hello",
+      "expected": "pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt hello --temp 0",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct",
+      "exact": false,
+      "valid_command": true
+    },
+    {
+      "id": "train:train journal.txt for 40 steps",
+      "split": "new-slot",
+      "input": "train journal.txt for 40 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct journal.txt --steps 40",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct journal.txt --steps 40",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "train:train notes.txt for 30 steps",
+      "split": "new-slot",
+      "input": "train notes.txt for 30 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 30",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 30",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "train:train memo.txt for 70 steps",
+      "split": "new-slot",
+      "input": "train memo.txt for 70 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 70",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 70",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:evaluate journal.txt",
+      "split": "new-slot",
+      "input": "evaluate journal.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct journal.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instructfirehose",
+      "exact": false,
+      "valid_command": true
+    },
+    {
+      "id": "tokenize:tokenize velvet",
+      "split": "new-slot",
+      "input": "tokenize velvet",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text velvet",
+      "predicted": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text Vec2[\"tealtemilk\"]",
+      "exact": false,
+      "valid_command": true
+    },
+    {
+      "id": "generate:generate from forest",
+      "split": "new-slot",
+      "input": "generate from forest",
+      "expected": "pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt forest --temp 0",
+      "predicted": "pythia transform HuggingFaceTB/SmolLM2-135M-Instruct --text forest",
+      "exact": false,
+      "valid_command": false
+    },
+    {
+      "id": "train:fine-tune on memo.txt for 30 steps",
+      "split": "new-slot",
+      "input": "fine-tune on memo.txt for 30 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 30",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 30",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:score memo.txt",
+      "split": "new-slot",
+      "input": "score memo.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct memo.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct memo.txt",
+      "exact": true,
+      "valid_command": true
+    }
+  ],
+  "train_sample": [
+    {
+      "id": "train:fine-tune on diary.txt for 20 steps",
+      "split": "train",
+      "input": "fine-tune on diary.txt for 20 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct diary.txt --steps 20",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct diary.txt --steps 20",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "info:show model info",
+      "split": "train",
+      "input": "show model info",
+      "expected": "pythia info HuggingFaceTB/SmolLM2-135M-Instruct",
+      "predicted": "pythia info HuggingFaceTB/SmolLM2-135M-Instruct",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "tokenize:count tokens in pearl",
+      "split": "train",
+      "input": "count tokens in pearl",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text pearl",
+      "predicted": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text pearl",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "tokenize:tokenize ember",
+      "split": "train",
+      "input": "tokenize ember",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text ember",
+      "predicted": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text ember",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "train:train poems.txt for 20 steps",
+      "split": "train",
+      "input": "train poems.txt for 20 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct poems.txt --steps 20",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct poems.txt --steps 20",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "train:train draft.txt for 20 steps",
+      "split": "train",
+      "input": "train draft.txt for 20 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct draft.txt --steps 20",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct draft.txt --steps 20",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "train:train poems.txt for 80 steps",
+      "split": "train",
+      "input": "train poems.txt for 80 steps",
+      "expected": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct poems.txt --steps 80",
+      "predicted": "pythia train HuggingFaceTB/SmolLM2-135M-Instruct poems.txt --steps 80",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:score letters.txt",
+      "split": "train",
+      "input": "score letters.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct letters.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct letters.txt",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:evaluate diary.txt",
+      "split": "train",
+      "input": "evaluate diary.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct diary.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct diary.txt",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:evaluate letters.txt",
+      "split": "train",
+      "input": "evaluate letters.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct letters.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct letters.txt",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "tokenize:count tokens in river",
+      "split": "train",
+      "input": "count tokens in river",
+      "expected": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river",
+      "predicted": "pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river",
+      "exact": true,
+      "valid_command": true
+    },
+    {
+      "id": "eval:evaluate notes.txt",
+      "split": "train",
+      "input": "evaluate notes.txt",
+      "expected": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct notes.txt",
+      "predicted": "pythia eval HuggingFaceTB/SmolLM2-135M-Instruct notes.txt",
+      "exact": true,
+      "valid_command": true
+    }
+  ]
+}

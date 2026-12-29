@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn a request into one Pythia command · Skillcard</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 16px/1.45 "Iowan Old Style", "Palatino Linotype", Palatino, serif; background: #141311; color: #f3efe6; }
+  main { max-width: 1080px; margin: 0 auto; padding: 36px 22px 64px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 10px; }
+  p, li { color: #d9d2c5; }
+  .kicker { color: #ff4f00; letter-spacing: 0.08em; text-transform: uppercase; font: 12px/1.2 ui-sans-serif, system-ui, sans-serif; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 22px; }
+  .card { background: #1e1c19; border: 1px solid #34302a; border-radius: 14px; padding: 14px 14px 12px; }
+  .card b { display: block; font: 28px/1.1 ui-sans-serif, system-ui, sans-serif; margin-top: 6px; }
+  .card span { color: #b9b3a8; font: 12px/1.3 ui-sans-serif, system-ui, sans-serif; }
+  table { width: 100%; border-collapse: collapse; font: 13px/1.35 ui-sans-serif, system-ui, sans-serif; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 8px; border-bottom: 1px solid #34302a; }
+  th { color: #b9b3a8; font-weight: 600; }
+  code { font: 12px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace; color: #f3efe6; white-space: pre-wrap; }
+  td.ok code { color: #b7e0b0; }
+  td.miss code { color: #f0b4a0; }
+  svg { width: 100%; height: auto; background: #1e1c19; border-radius: 14px; }
+  .note { font-size: 14px; }
+  @media (max-width: 800px) { .grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Skillcard · local training with Pythia</div>
+  <h1>Turn a request into one Pythia command</h1>
+  <p>A local model learns to write a valid pythia command from a short request.</p>
+  <p class="note">pythia 1.3.1 · HuggingFaceTB/SmolLM2-135M-Instruct · pack pythia-commands</p>
+  <div class="grid">
+    <div class="card"><span>Base exact match</span><b>0/14</b></div>
+    <div class="card"><span>Trained exact match</span><b>10/14</b></div>
+    <div class="card"><span>Completion loss</span><b>0.3633</b></div>
+    <div class="card"><span>Train time</span><b>445s</b></div>
+  </div>
+  <h2>Held-out loss while training</h2>
+  <p class="note">Pythia keeps the checkpoint with the best held-out loss. This curve is the trainer's own masked loss, not <code>pythia eval</code>.</p>
+  <svg viewBox="0 0 640 180" role="img" aria-label="Held-out loss during training"><polyline fill="none" stroke="#ff4f00" stroke-width="2.5" points="28.0,28.0 174.0,135.5 320.0,148.2 466.0,152.0 612.0,151.5"/><circle cx="28.0" cy="28.0" r="3.5" fill="#ff4f00"/><circle cx="174.0" cy="135.5" r="3.5" fill="#ff4f00"/><circle cx="320.0" cy="148.2" r="3.5" fill="#ff4f00"/><circle cx="466.0" cy="152.0" r="3.5" fill="#ff4f00"/><circle cx="612.0" cy="151.5" r="3.5" fill="#ff4f00"/><text x="28" y="16" fill="#b9b3a8" font-size="12">held-out loss 4.97</text><text x="28" y="172" fill="#b9b3a8" font-size="12">step 0</text><text x="564" y="172" fill="#b9b3a8" font-size="12">step 100</text></svg>
+  <h2>Two ways to read the same adapter</h2>
+  <table>
+    <thead><tr><th></th><th>Completion loss</th><th>pythia eval loss</th><th>pythia eval perplexity</th></tr></thead>
+    <tbody>
+      <tr><td>Base</td><td>4.7805</td><td>2.9316</td><td>18.76</td></tr>
+      <tr><td>After LoRA</td><td>0.3633</td><td>2.4709</td><td>11.83</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Completion loss is measured with Pythia on the assistant tokens only. <code>pythia eval</code> reads a text file and scores every token, so the prompt and the wording around the answer stay in the number.</p>
+  <h2>Held-out splits</h2>
+  <ul><li><b>paraphrase</b> exact 5/6 (83.3%)</li><li><b>new-slot</b> exact 5/8 (62.5%)</li></ul>
+  <h2>Before and after</h2>
+  <table>
+    <thead><tr><th>Split</th><th>Request</th><th>Base</th><th>Trained</th><th>Expected</th></tr></thead>
+    <tbody>
+      <tr><td>paraphrase</td><td>please train notes.txt for 40 steps</td><td><code>Here is the Pythia Command to Train Notes:</code></td><td class='ok'><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 40</code></td><td><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 40</code></td></tr><tr><td>paraphrase</td><td>could you evaluate poems.txt</td><td><code>I&#x27;m ready to help with that! Here&#x27;s a simple Pythia command for evaluating poems in the &quot;Evaluate Poems&quot; folder:</code></td><td class='ok'><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instruct poems.txt</code></td><td><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instruct poems.txt</code></td></tr><tr><td>paraphrase</td><td>I want the model info</td><td><code>I&#x27;m ready to help you with your data analysis needs! Here&#x27;s a simple Pythia command that can be used to retrieve the model information:</code></td><td class='ok'><code>pythia info HuggingFaceTB/SmolLM2-135M-Instruct</code></td><td><code>pythia info HuggingFaceTB/SmolLM2-135M-Instruct</code></td></tr><tr><td>paraphrase</td><td>please benchmark the model</td><td><code>```python</code></td><td class='ok'><code>pythia bench HuggingFaceTB/SmolLM2-135M-Instruct</code></td><td><code>pythia bench HuggingFaceTB/SmolLM2-135M-Instruct</code></td></tr><tr><td>paraphrase</td><td>please tokenize river</td><td><code>```python</code></td><td class='ok'><code>pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river</code></td><td><code>pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river</code></td></tr><tr><td>paraphrase</td><td>please generate from hello</td><td><code>```python</code></td><td class='miss'><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instruct</code></td><td><code>pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt hello --temp 0</code></td></tr><tr><td>new-slot</td><td>train journal.txt for 40 steps</td><td><code>Here&#x27;s the Pythia command to train a journal file:</code></td><td class='ok'><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct journal.txt --steps 40</code></td><td><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct journal.txt --steps 40</code></td></tr><tr><td>new-slot</td><td>train notes.txt for 30 steps</td><td><code>Here is the Pythia Command to Train Notes:</code></td><td class='ok'><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 30</code></td><td><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 30</code></td></tr><tr><td>new-slot</td><td>train memo.txt for 70 steps</td><td><code>```python</code></td><td class='ok'><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 70</code></td><td><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 70</code></td></tr><tr><td>new-slot</td><td>evaluate journal.txt</td><td><code>I&#x27;m ready to help you with your request! Here&#x27;s the Pythia Command for evaluating a journal file:</code></td><td class='miss'><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instructfirehose</code></td><td><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instruct journal.txt</code></td></tr><tr><td>new-slot</td><td>tokenize velvet</td><td><code>```python</code></td><td class='miss'><code>pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text Vec2[&quot;tealtemilk&quot;]</code></td><td><code>pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text velvet</code></td></tr><tr><td>new-slot</td><td>generate from forest</td><td><code>I&#x27;m ready to help you with your project! Here&#x27;s a simple command that generates from the forest:</code></td><td class='miss'><code>pythia transform HuggingFaceTB/SmolLM2-135M-Instruct --text forest</code></td><td><code>pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt forest --temp 0</code></td></tr><tr><td>new-slot</td><td>fine-tune on memo.txt for 30 steps</td><td><code>```python</code></td><td class='ok'><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 30</code></td><td><code>pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 30</code></td></tr><tr><td>new-slot</td><td>score memo.txt</td><td><code>```python</code></td><td class='ok'><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instruct memo.txt</code></td><td><code>pythia eval HuggingFaceTB/SmolLM2-135M-Instruct memo.txt</code></td></tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>

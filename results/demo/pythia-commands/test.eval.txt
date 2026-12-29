@@ -1,0 +1,41 @@
+Write one pythia command and nothing else. Request: please train notes.txt for 40 steps
+pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 40
+
+Write one pythia command and nothing else. Request: could you evaluate poems.txt
+pythia eval HuggingFaceTB/SmolLM2-135M-Instruct poems.txt
+
+Write one pythia command and nothing else. Request: I want the model info
+pythia info HuggingFaceTB/SmolLM2-135M-Instruct
+
+Write one pythia command and nothing else. Request: please benchmark the model
+pythia bench HuggingFaceTB/SmolLM2-135M-Instruct
+
+Write one pythia command and nothing else. Request: please tokenize river
+pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text river
+
+Write one pythia command and nothing else. Request: please generate from hello
+pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt hello --temp 0
+
+Write one pythia command and nothing else. Request: train journal.txt for 40 steps
+pythia train HuggingFaceTB/SmolLM2-135M-Instruct journal.txt --steps 40
+
+Write one pythia command and nothing else. Request: train notes.txt for 30 steps
+pythia train HuggingFaceTB/SmolLM2-135M-Instruct notes.txt --steps 30
+
+Write one pythia command and nothing else. Request: train memo.txt for 70 steps
+pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 70
+
+Write one pythia command and nothing else. Request: evaluate journal.txt
+pythia eval HuggingFaceTB/SmolLM2-135M-Instruct journal.txt
+
+Write one pythia command and nothing else. Request: tokenize velvet
+pythia tokenize HuggingFaceTB/SmolLM2-135M-Instruct --text velvet
+
+Write one pythia command and nothing else. Request: generate from forest
+pythia generate HuggingFaceTB/SmolLM2-135M-Instruct --prompt forest --temp 0
+
+Write one pythia command and nothing else. Request: fine-tune on memo.txt for 30 steps
+pythia train HuggingFaceTB/SmolLM2-135M-Instruct memo.txt --steps 30
+
+Write one pythia command and nothing else. Request: score memo.txt
+pythia eval HuggingFaceTB/SmolLM2-135M-Instruct memo.txt
